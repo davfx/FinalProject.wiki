@@ -1,1 +1,5 @@
-Welcome to the FinalProject wiki!
+By, 
+
+Alejandro Fernández
+Mateu Tur
+David Valls
